@@ -10,10 +10,6 @@
   background-size: cover;
 }
 
-.svg-sprite {
-  display: none;
-}
-
 .width-clamp {
   width: min(var(--width-clamp), 100%);
 }
@@ -31,12 +27,12 @@
   border: 2px solid #000;
 }
 
-.header h1 {
+.header__logo {
   font-size: clamp(3.0625rem, 2.7104rem + 1.5023vw, 4.0625rem);
   padding-bottom: clamp(0.625rem, 0.4049rem + 0.939vw, 1.25rem);
 }
 
-.header h2 {
+.header__title {
   font-size: clamp(0.875rem, 0.6769rem + 0.8451vw, 1.4375rem);
   text-transform: uppercase;
 }
@@ -166,7 +162,7 @@
   display: block;
   flex-shrink: 0;
   position: relative;
-  color: var(--button-text-color);
+  filter: invert(1);
   mix-blend-mode: difference;
 }
 
@@ -273,12 +269,15 @@
   height: 39px;
 }
 
-.modal__button {
+.modal__form {
   grid-column: 1 / -1;
+}
+
+.modal__button {
   width: 100%;
   height: 38px;
 }
 
-.footer {
+.main {
   padding-bottom: 100px;
 }
