@@ -2,7 +2,7 @@
 
 Учебный проект Яндекс Практикума: страница-ретроспектива из восьми карточек о пути обучения вёрстке.
 
-**Опубликованный сайт:** https://aakostrykin.github.io/zakrivayuschiy-teg-fd/
+**Опубликованный сайт:** https://aakostrykin.github.io/zakrivayuschiy-teg-f/
 
 ## Что внутри
 
@@ -23,11 +23,13 @@ HTML5, CSS3 (custom properties, flexbox, grid, `clamp()`, transitions, `@keyfram
 
 ```
 ├── index.html
-├── scripts.js
+├── scripts/
+│   ├── dialog.js     # открытие и закрытие модального окна
+│   └── like.js       # лайк иконки из прекода
 ├── fonts/            # PressStart2P, Inter (вариативный) + fonts.css
 ├── images/           # car.png, favicon.ico, favicon.svg, favicon.png
 └── styles/
-    ├── global.css      # сброс стилей
+    ├── globals.css     # сброс стилей
     ├── variables.css   # все CSS-переменные
     ├── style.css       # основные стили
     └── animations.css  # переходы и @keyframes анимации сердца
