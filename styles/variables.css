@@ -1,0 +1,27 @@
+﻿:root {
+  --font-main: "Inter", Arial, sans-serif;
+  --font-accent: "PressStart2P-Regular", "Courier New", monospace;
+
+  --weight-text: 400;
+  --weight-heading: 700;
+
+  --width-clamp: clamp(23.4375rem, 16.2852rem + 30.5164vw, 43.75rem);
+
+  --bg-gradient:
+    repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a 100%);
+
+  --text-stroke-color: #fff;
+
+  --accent-color: #000;
+  --button-text-color: #fff;
+
+  --contour-color: #000;
+  --animation-fill-color: #ff0000;
+}
+
+.page {
+  font-family: var(--font-main);
+  font-variation-settings: "wght" var(--weight-text);
+}
