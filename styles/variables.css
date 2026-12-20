@@ -20,8 +20,3 @@
   --contour-color: #000;
   --animation-fill-color: #ff0000;
 }
-
-.page {
-  font-family: var(--font-main);
-  font-variation-settings: "wght" var(--weight-text);
-}
