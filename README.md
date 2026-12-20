@@ -2,7 +2,7 @@
 
 Учебный проект Яндекс Практикума: страница-ретроспектива из восьми карточек о пути обучения вёрстке.
 
-**Опубликованный сайт:** https://aakostrykin.github.io/closing-tag/
+**Опубликованный сайт:** https://aakostrykin.github.io/zakrivayuschiy-teg-fd/
 
 ## Что внутри
 
